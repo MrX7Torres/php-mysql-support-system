@@ -40,6 +40,6 @@ This project simulates a relational database interface with full CRUD functional
 ## 🧠 Author
 
 - Jesús Antonio Torres Contreras
-- 
+  
 ## 📚 License
 This project is for academic and educational purposes.
